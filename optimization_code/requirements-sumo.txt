@@ -1,0 +1,3 @@
+traci==1.29.0
+sumolib==1.29.0
+PyMySQL==1.1.2
